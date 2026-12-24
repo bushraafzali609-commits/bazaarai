@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Afghan bazaar with hanging carpets">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7d9a0"/>
+      <stop offset="1" stop-color="#eeb877"/>
+    </linearGradient>
+    <pattern id="rug" width="60" height="60" patternUnits="userSpaceOnUse">
+      <rect width="60" height="60" fill="#8e2b2b"/>
+      <path d="M30 6 L54 30 L30 54 L6 30 Z" fill="none" stroke="#e8c9a0" stroke-width="3"/>
+      <path d="M30 18 L42 30 L30 42 L18 30 Z" fill="#1d3557"/>
+      <circle cx="30" cy="30" r="4" fill="#d9a441"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <circle cx="655" cy="105" r="52" fill="#f9e9c4" opacity="0.9"/>
+  <path d="M0 470 L800 470 L800 600 L0 600 Z" fill="#c98f57"/>
+  <path d="M0 470 L800 470 L800 486 L0 486 Z" fill="#a8724a"/>
+  <g>
+    <path d="M90 470 L90 150 Q90 90 150 90 Q210 90 210 150 L210 470 Z" fill="#8a6136"/>
+    <path d="M112 470 L112 158 Q112 116 150 116 Q188 116 188 158 L188 470 Z" fill="#5e3f26"/>
+  </g>
+  <g>
+    <path d="M560 470 L560 190 Q560 130 620 130 Q680 130 680 190 L680 470 Z" fill="#8a6136"/>
+    <path d="M582 470 L582 196 Q582 154 620 154 Q658 154 658 196 L658 470 Z" fill="#5e3f26"/>
+  </g>
+  <g>
+    <rect x="248" y="120" width="270" height="330" rx="4" fill="url(#rug)" stroke="#e8c9a0" stroke-width="6"/>
+    <rect x="248" y="120" width="270" height="34" fill="#5e1d1d"/>
+    <rect x="248" y="416" width="270" height="34" fill="#5e1d1d"/>
+    <g stroke="#e8c9a0" stroke-width="4" stroke-linecap="round">
+      <path d="M262 450 L262 470 M286 450 L286 474 M310 450 L310 470 M334 450 L334 474 M358 450 L358 470 M382 450 L382 474 M406 450 L406 470 M430 450 L430 474 M454 450 L454 470 M478 450 L478 474 M498 450 L498 470"/>
+    </g>
+    <rect x="330" y="86" width="106" height="40" rx="6" fill="#1d4e89"/>
+    <path d="M383 86 L383 66" stroke="#5e3f26" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g>
+    <ellipse cx="160" cy="470" rx="60" ry="14" fill="#8a6136"/>
+    <path d="M118 466 Q112 410 140 392 Q160 380 180 392 Q208 410 202 466 Z" fill="#1d4e89"/>
+    <ellipse cx="160" cy="392" rx="21" ry="8" fill="#123a6b"/>
+    <path d="M126 430 Q160 444 194 430" fill="none" stroke="#e8c9a0" stroke-width="4"/>
+  </g>
+  <g>
+    <ellipse cx="630" cy="470" rx="66" ry="14" fill="#8a6136"/>
+    <path d="M584 464 Q578 420 604 404 Q630 390 656 404 Q682 420 676 464 Z" fill="#2a9d8f"/>
+    <ellipse cx="630" cy="404" rx="24" ry="9" fill="#1f7a6e"/>
+    <path d="M592 434 Q630 448 668 434" fill="none" stroke="#f5ede1" stroke-width="4"/>
+  </g>
+  <g fill="#7a5433">
+    <rect x="330" y="452" width="140" height="18" rx="4"/>
+    <rect x="344" y="470" width="12" height="34"/>
+    <rect x="444" y="470" width="12" height="34"/>
+  </g>
+  <g fill="#a63a2b">
+    <circle cx="366" cy="444" r="13"/>
+    <circle cx="396" cy="442" r="13"/>
+  </g>
+  <g fill="#d9a441">
+    <circle cx="426" cy="444" r="13"/>
+    <circle cx="452" cy="446" r="11"/>
+  </g>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Atlas ikat silk fabric from Balkh">
+  <rect width="800" height="600" fill="#f5ede1"/>
+  <g>
+    <path d="M120 120 L680 120 L700 480 L100 480 Z" fill="#fdf8ec"/>
+    <g opacity="0.95">
+      <g fill="#e8a838">
+        <path d="M180 160 q26 34 0 68 q-26 -34 0 -68 Z"/>
+        <path d="M320 160 q26 34 0 68 q-26 -34 0 -68 Z"/>
+        <path d="M460 160 q26 34 0 68 q-26 -34 0 -68 Z"/>
+        <path d="M600 160 q26 34 0 68 q-26 -34 0 -68 Z"/>
+        <path d="M180 290 q26 34 0 68 q-26 -34 0 -68 Z"/>
+        <path d="M320 290 q26 34 0 68 q-26 -34 0 -68 Z"/>
+        <path d="M460 290 q26 34 0 68 q-26 -34 0 -68 Z"/>
+        <path d="M600 290 q26 34 0 68 q-26 -34 0 -68 Z"/>
+        <path d="M250 390 q26 34 0 68 q-26 -34 0 -68 Z"/>
+        <path d="M390 390 q26 34 0 68 q-26 -34 0 -68 Z"/>
+        <path d="M530 390 q26 34 0 68 q-26 -34 0 -68 Z"/>
+      </g>
+      <g fill="#a63a2b">
+        <path d="M250 190 q30 40 0 80 q-30 -40 0 -80 Z"/>
+        <path d="M390 190 q30 40 0 80 q-30 -40 0 -80 Z"/>
+        <path d="M530 190 q30 40 0 80 q-30 -40 0 -80 Z"/>
+        <path d="M180 340 q30 40 0 80 q-30 -40 0 -80 Z"/>
+        <path d="M320 340 q30 40 0 80 q-30 -40 0 -80 Z"/>
+        <path d="M460 340 q30 40 0 80 q-30 -40 0 -80 Z"/>
+        <path d="M600 340 q30 40 0 80 q-30 -40 0 -80 Z"/>
+      </g>
+      <g fill="#1d4e89">
+        <path d="M250 250 q20 26 0 52 q-20 -26 0 -52 Z"/>
+        <path d="M390 250 q20 26 0 52 q-20 -26 0 -52 Z"/>
+        <path d="M530 250 q20 26 0 52 q-20 -26 0 -52 Z"/>
+        <path d="M250 130 q20 26 0 52 q-20 -26 0 -52 Z"/>
+        <path d="M390 130 q20 26 0 52 q-20 -26 0 -52 Z"/>
+        <path d="M530 130 q20 26 0 52 q-20 -26 0 -52 Z"/>
+        <path d="M320 440 q20 26 0 52 q-20 -26 0 -52 Z"/>
+        <path d="M460 440 q20 26 0 52 q-20 -26 0 -52 Z"/>
+      </g>
+      <g fill="#2a9d8f" opacity="0.85">
+        <ellipse cx="215" cy="255" rx="10" ry="26"/>
+        <ellipse cx="355" cy="255" rx="10" ry="26"/>
+        <ellipse cx="495" cy="255" rx="10" ry="26"/>
+        <ellipse cx="635" cy="255" rx="10" ry="26"/>
+        <ellipse cx="215" cy="420" rx="10" ry="24"/>
+        <ellipse cx="355" cy="420" rx="10" ry="24"/>
+        <ellipse cx="495" cy="420" rx="10" ry="24"/>
+      </g>
+    </g>
+    <g stroke="#e8c9a0" stroke-width="3" opacity="0.7">
+      <path d="M140 140 L660 140 M136 460 L664 460"/>
+    </g>
+    <path d="M120 120 L680 120 L700 480 L100 480 Z" fill="none" stroke="#d9cbb5" stroke-width="6"/>
+    <path d="M440 120 L460 480" stroke="#e0d3bf" stroke-width="14" opacity="0.55"/>
+    <path d="M120 300 L690 300" stroke="#e0d3bf" stroke-width="10" opacity="0.4"/>
+  </g>
+  <g fill="#e8a838">
+    <path d="M100 480 L130 500 L100 500 Z"/>
+    <path d="M700 480 L670 500 L700 500 Z"/>
+  </g>
+</svg>

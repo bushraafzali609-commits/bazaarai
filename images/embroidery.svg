@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Hand-embroidered Afghan textile">
+  <rect width="800" height="600" fill="#f7f1e6"/>
+  <rect x="30" y="30" width="740" height="540" fill="#fffdf8" stroke="#e2d6c3" stroke-width="3"/>
+  <rect x="52" y="52" width="696" height="496" fill="none" stroke="#a63a2b" stroke-width="5" stroke-dasharray="16 10" stroke-linecap="round"/>
+  <rect x="74" y="74" width="652" height="452" fill="none" stroke="#2a9d8f" stroke-width="5" stroke-dasharray="6 12" stroke-linecap="round"/>
+  <g fill="none" stroke="#1d4e89" stroke-width="6" stroke-linecap="round">
+    <path d="M400 500 Q380 400 300 340 Q240 296 220 220"/>
+    <path d="M400 500 Q420 400 500 340 Q560 296 580 220"/>
+    <path d="M400 500 Q400 400 400 300"/>
+  </g>
+  <g fill="#2a9d8f">
+    <ellipse cx="345" cy="395" rx="26" ry="13" transform="rotate(-35 345 395)"/>
+    <ellipse cx="455" cy="395" rx="26" ry="13" transform="rotate(35 455 395)"/>
+    <ellipse cx="368" cy="330" rx="24" ry="12" transform="rotate(-55 368 330)"/>
+    <ellipse cx="432" cy="330" rx="24" ry="12" transform="rotate(55 432 330)"/>
+    <ellipse cx="270" cy="300" rx="24" ry="12" transform="rotate(-40 270 300)"/>
+    <ellipse cx="530" cy="300" rx="24" ry="12" transform="rotate(40 530 300)"/>
+  </g>
+  <g>
+    <g transform="translate(400 262)">
+      <g fill="#a63a2b"><circle cx="0" cy="-34" r="20"/><circle cx="32" cy="-10" r="20"/><circle cx="20" cy="28" r="20"/><circle cx="-20" cy="28" r="20"/><circle cx="-32" cy="-10" r="20"/></g>
+      <circle r="18" fill="#d9a441"/>
+    </g>
+    <g transform="translate(220 180)">
+      <g fill="#1d4e89"><circle cx="0" cy="-26" r="15"/><circle cx="25" cy="-8" r="15"/><circle cx="15" cy="22" r="15"/><circle cx="-15" cy="22" r="15"/><circle cx="-25" cy="-8" r="15"/></g>
+      <circle r="13" fill="#f7f1e6"/>
+    </g>
+    <g transform="translate(580 180)">
+      <g fill="#a63a2b"><circle cx="0" cy="-26" r="15"/><circle cx="25" cy="-8" r="15"/><circle cx="15" cy="22" r="15"/><circle cx="-15" cy="22" r="15"/><circle cx="-25" cy="-8" r="15"/></g>
+      <circle r="13" fill="#f7f1e6"/>
+    </g>
+    <g transform="translate(400 140)">
+      <g fill="#d9a441"><circle cx="0" cy="-24" r="14"/><circle cx="23" cy="-7" r="14"/><circle cx="14" cy="20" r="14"/><circle cx="-14" cy="20" r="14"/><circle cx="-23" cy="-7" r="14"/></g>
+      <circle r="12" fill="#a63a2b"/>
+    </g>
+  </g>
+  <g fill="#2a9d8f">
+    <circle cx="140" cy="140" r="8"/><circle cx="660" cy="140" r="8"/>
+    <circle cx="140" cy="460" r="8"/><circle cx="660" cy="460" r="8"/>
+    <circle cx="400" cy="420" r="8"/>
+  </g>
+  <g fill="#a63a2b">
+    <circle cx="180" cy="470" r="7"/><circle cx="620" cy="470" r="7"/>
+    <circle cx="400" cy="460" r="7"/>
+  </g>
+</svg>

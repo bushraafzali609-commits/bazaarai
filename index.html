@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BazaarAI — a digital catalog of Afghan handicrafts and handmade products.">
+  <title>BazaarAI — Afghan Handicrafts Catalog</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <span class="logo">Bazaar<span class="logo-accent">AI</span></span>
+      <nav class="nav">
+        <a href="#culture">Culture</a>
+        <a href="#catalog">Catalog</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <h1>Afghan Handicrafts, Handmade with History</h1>
+        <p>Explore a digital catalog of Afghan carpets, pottery, jewelry, gemstones and textiles — each piece carrying centuries of craft and culture from the bazaars of Afghanistan.</p>
+        <a class="btn" href="#catalog">Browse the Catalog</a>
+      </div>
+      <div class="hero-image">
+        <img src="images/hero-bazaar.svg" alt="An Afghan bazaar stall with handwoven carpets and textiles" onerror="this.parentElement.classList.add('no-img')">
+      </div>
+    </div>
+  </section>
+
+  <section id="culture" class="culture">
+    <div class="wrap">
+      <h2>Introducing Afghan Culture</h2>
+      <p class="lead">Afghanistan sits at the crossroads of Central and South Asia — for over two thousand years, caravans along the Silk Road carried silk, spices and stories through its cities. That history lives on in its crafts.</p>
+      <div class="culture-grid">
+        <article class="culture-card">
+          <h3>Living Traditions</h3>
+          <p>Carpet weaving, pottery and embroidery are passed from parent to child. Many designs are memorized rather than written down, so every piece is unique to the family that made it.</p>
+        </article>
+        <article class="culture-card">
+          <h3>The Bazaar Spirit</h3>
+          <p>Markets like the old bazaars of Kabul, Herat and Mazar-i-Sharif are social places as much as shops — a tradition of hospitality, bargaining and craftsmanship that still thrives today.</p>
+        </article>
+        <article class="culture-card">
+          <h3>Regional Styles</h3>
+          <p>Each province has its own look: deep reds from the north, lapis blues of Mazar pottery, silver coin jewelry of the Kuchi nomads, and bright embroidery from Herat.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog" class="catalog">
+    <div class="wrap">
+      <h2>Product Catalog</h2>
+      <p class="lead">Twelve handmade Afghan products. Tap any card to see full details.</p>
+
+      <div class="grid">
+
+        <article class="card" data-id="carpet" tabindex="0" role="button" aria-label="View details: Khal Mohammadi Carpet">
+          <div class="card-img"><img src="images/carpet.svg" alt="Khal Mohammadi hand-knotted carpet" loading="lazy" onerror="this.parentElement.classList.add('no-img')"></div>
+          <div class="card-body">
+            <span class="tag">Balkh Province</span>
+            <h3>Khal Mohammadi Carpet</h3>
+            <p>A hand-knotted wool rug in deep madder reds, woven in northern Afghanistan. Its bold geometric motifs are memorized and passed down through generations of weaving families.</p>
+            <span class="card-hint">View details →</span>
+          </div>
+        </article>
+
+        <article class="card" data-id="pottery" tabindex="0" role="button" aria-label="View details: Lapis Blue Pottery">
+          <div class="card-img"><img src="images/pottery.svg" alt="Blue glazed pottery from Mazar-i-Sharif" loading="lazy" onerror="this.parentElement.classList.add('no-img')"></div>
+          <div class="card-body">
+            <span class="tag">Mazar-i-Sharif</span>
+            <h3>Lapis Blue Pottery</h3>
+            <p>Vases and bowls glazed in lapis and turquoise, made in the city famous for the blue-tiled shrine of Ali. Each piece is thrown on the wheel and painted by hand.</p>
+            <span class="card-hint">View details →</span>
+          </div>
+        </article>
+
+        <article class="card" data-id="jewelry" tabindex="0" role="button" aria-label="View details: Kuchi Silver Jewelry">
+          <div class="card-img"><img src="images/jewelry.svg" alt="Kuchi tribal silver necklace" loading="lazy" onerror="this.parentElement.classList.add('no-img')"></div>
+          <div class="card-body">
+            <span class="tag">Kuchi Nomads</span>
+            <h3>Kuchi Silver Jewelry</h3>
+            <p>A necklace of hammered silver, old coins and colored glass beads worn by nomadic Kuchi families. Traditionally, a family's wealth and history were worn as jewelry.</p>
+            <span class="card-hint">View details →</span>
+          </div>
+        </article>
+
+        <article class="card" data-id="filigree" tabindex="0" role="button" aria-label="View details: Badakhshani Silver Filigree Necklace">
+          <div class="card-img"><img src="images/filigree.svg" alt="Silver filigree necklace from Badakhshan" loading="lazy" onerror="this.parentElement.classList.add('no-img')"></div>
+          <div class="card-body">
+            <span class="tag">Badakhshan</span>
+            <h3>Silver Filigree Necklace</h3>
+            <p>Fine silver wire coiled into lace-like patterns, accented with turquoise and carnelian — the delicate filigree work of Badakhshan's Wakhan corridor silversmiths.</p>
+            <span class="card-hint">View details →</span>
+          </div>
+        </article>
+
+        <article class="card" data-id="belt" tabindex="0" role="button" aria-label="View details: Balkh Silver Belt Buckle">
+          <div class="card-img"><img src="images/belt.svg" alt="Engraved silver belt buckle from Balkh" loading="lazy" onerror="this.parentElement.classList.add('no-img')"></div>
+          <div class="card-body">
+            <span class="tag">Mazar-i-Sharif</span>
+            <h3>Silver Belt Buckle</h3>
+            <p>An engraved silver buckle worn over the chapan robe at weddings and festivals, decorated with the same geometric stars found on the tilework of the Blue Mosque.</p>
+            <span class="card-hint">View details →</span>
+          </div>
+        </article>
+
+        <article class="card" data-id="lapis" tabindex="0" role="button" aria-label="View details: Lapis Lazuli of Badakhshan">
+          <div class="card-img"><img src="images/lapis.svg" alt="Lapis lazuli stone from Badakhshan" loading="lazy" onerror="this.parentElement.classList.add('no-img')"></div>
+          <div class="card-body">
+            <span class="tag">Badakhshan</span>
+            <h3>Lapis Lazuli Stone</h3>
+            <p>Deep-blue lapis speckled with gold pyrite, cut from the Sar-e-Sang mines — the oldest continuously worked gem mines on Earth and the source of history's most famous blues.</p>
+            <span class="card-hint">View details →</span>
+          </div>
+        </article>
+
+        <article class="card" data-id="ruby" tabindex="0" role="button" aria-label="View details: Badakhshan Ruby and Spinel">
+          <div class="card-img"><img src="images/ruby.svg" alt="Faceted ruby and spinel gemstones" loading="lazy" onerror="this.parentElement.classList.add('no-img')"></div>
+          <div class="card-body">
+            <span class="tag">Badakhshan</span>
+            <h3>Ruby &amp; Spinel Gems</h3>
+            <p>Hand-cut ruby and spinel from Afghanistan's high valleys — the stones once prized as "Balas rubies" in Mughal and Persian crowns, mined without machines for centuries.</p>
+            <span class="card-hint">View details →</span>
+          </div>
+        </article>
+
+        <article class="card" data-id="embroidery" tabindex="0" role="button" aria-label="View details: Hand Embroidery">
+          <div class="card-img"><img src="images/embroidery.svg" alt="Hand-embroidered Afghan textile" loading="lazy" onerror="this.parentElement.classList.add('no-img')"></div>
+          <div class="card-body">
+            <span class="tag">Herat &amp; Kabul</span>
+            <h3>Hand Embroidery</h3>
+            <p>Silk and cotton thread stitched into floral patterns for dresses and household cloths. The craft is taught from mother to daughter, often starting in early childhood.</p>
+            <span class="card-hint">View details →</span>
+          </div>
+        </article>
+
+        <article class="card" data-id="tikai" tabindex="0" role="button" aria-label="View details: Tajik Embroidered Skullcap">
+          <div class="card-img"><img src="images/tikai.svg" alt="Tajik embroidered skullcap tikai" loading="lazy" onerror="this.parentElement.classList.add('no-img')"></div>
+          <div class="card-body">
+            <span class="tag">Kunduz &amp; Baghlan</span>
+            <h3>Tajik Embroidered Cap</h3>
+            <p>A tikai skullcap densely stitched with tulip and medallion motifs in silk and metallic thread — worn on Fridays and holidays, its pattern often identifies the wearer's home district.</p>
+            <span class="card-hint">View details →</span>
+          </div>
+        </article>
+
+        <article class="card" data-id="atlas" tabindex="0" role="button" aria-label="View details: Atlas Silk Fabric">
+          <div class="card-img"><img src="images/atlas.svg" alt="Atlas ikat silk fabric from Balkh" loading="lazy" onerror="this.parentElement.classList.add('no-img')"></div>
+          <div class="card-body">
+            <span class="tag">Balkh Province</span>
+            <h3>Atlas Silk Fabric</h3>
+            <p>Hand-woven ikat silk with the classic blurred-edge pattern in gold and crimson — the bright cloth used for northern Afghan wedding dresses and robes.</p>
+            <span class="card-hint">View details →</span>
+          </div>
+        </article>
+
+        <article class="card" data-id="woodwork" tabindex="0" role="button" aria-label="View details: Carved Walnut Woodwork">
+          <div class="card-img"><img src="images/woodwork.svg" alt="Carved walnut wood panel" loading="lazy" onerror="this.parentElement.classList.add('no-img')"></div>
+          <div class="card-body">
+            <span class="tag">Herat</span>
+            <h3>Carved Walnut Woodwork</h3>
+            <p>Cabinet doors, frames and boxes cut from Afghan walnut, decorated with repeating geometric patterns. No nails are used — the panels fit together with wooden joints.</p>
+            <span class="card-hint">View details →</span>
+          </div>
+        </article>
+
+        <article class="card" data-id="felt" tabindex="0" role="button" aria-label="View details: Namad Felt Slippers">
+          <div class="card-img"><img src="images/felt.svg" alt="Handmade namad felt slippers" loading="lazy" onerror="this.parentElement.classList.add('no-img')"></div>
+          <div class="card-body">
+            <span class="tag">Central Highlands</span>
+            <h3>Namad Felt Slippers</h3>
+            <p>Wool rolled and pressed into thick felt, then cut and stitched into warm slippers with bright patterns. A craft perfectly suited to the cold mountain winters.</p>
+            <span class="card-hint">View details →</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>BazaarAI — Afghan Handicrafts Catalog</p>
+      <p class="muted">A simple cultural showcase. No login, no payments.</p>
+    </div>
+  </footer>
+
+  <!-- Product detail view -->
+  <div class="modal" id="product-modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" data-close aria-label="Close details">&times;</button>
+      <div class="modal-img"><img id="modal-img" alt=""></div>
+      <div class="modal-body">
+        <span class="tag" id="modal-region"></span>
+        <h3 id="modal-title"></h3>
+        <div class="modal-section">
+          <h4>Cultural Background</h4>
+          <p id="modal-cultural"></p>
+        </div>
+        <div class="modal-section">
+          <h4>Materials</h4>
+          <p id="modal-materials"></p>
+        </div>
+        <div class="modal-section">
+          <h4>Description</h4>
+          <p id="modal-desc"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Hand-knotted Afghan carpet">
+  <defs>
+    <pattern id="field" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect width="80" height="80" fill="#8e2b2b"/>
+      <path d="M40 8 L72 40 L40 72 L8 40 Z" fill="none" stroke="#e8c9a0" stroke-width="3"/>
+      <path d="M40 22 L58 40 L40 58 L22 40 Z" fill="#1d3557"/>
+      <path d="M40 32 L48 40 L40 48 L32 40 Z" fill="#d9a441"/>
+      <circle cx="4" cy="4" r="3" fill="#e8c9a0"/>
+      <circle cx="76" cy="4" r="3" fill="#e8c9a0"/>
+      <circle cx="4" cy="76" r="3" fill="#e8c9a0"/>
+      <circle cx="76" cy="76" r="3" fill="#e8c9a0"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="#5e1d1d"/>
+  <rect x="16" y="16" width="768" height="568" fill="none" stroke="#e8c9a0" stroke-width="6"/>
+  <rect x="34" y="34" width="732" height="532" fill="none" stroke="#1d3557" stroke-width="10"/>
+  <rect x="52" y="52" width="696" height="496" fill="url(#field)"/>
+  <g transform="translate(400 300)">
+    <path d="M0 -150 L130 0 L0 150 L-130 0 Z" fill="#8e2b2b" stroke="#e8c9a0" stroke-width="6"/>
+    <path d="M0 -100 L90 0 L0 100 L-90 0 Z" fill="#1d3557"/>
+    <path d="M0 -58 L52 0 L0 58 L-52 0 Z" fill="#d9a441"/>
+    <path d="M0 -26 L24 0 L0 26 L-24 0 Z" fill="#8e2b2b"/>
+  </g>
+  <rect x="52" y="52" width="696" height="496" fill="none" stroke="#e8c9a0" stroke-width="4"/>
+</svg>

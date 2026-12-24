@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Handmade namad felt slippers">
+  <rect width="800" height="600" fill="#f5ede1"/>
+  <ellipse cx="400" cy="530" rx="300" ry="26" fill="#e5d8c4"/>
+  <g>
+    <path d="M170 470 Q150 380 210 330 Q270 282 350 300 Q430 318 450 380 Q468 438 430 470 Q330 500 170 470 Z" fill="#8e2b2b"/>
+    <path d="M182 458 Q170 386 220 344 Q276 300 344 316 Q414 332 432 384 Q446 430 416 456 Q324 484 182 458 Z" fill="#a63a2b"/>
+    <path d="M196 448 Q240 424 300 428 Q370 432 418 452" fill="none" stroke="#f5ede1" stroke-width="7" stroke-linecap="round" stroke-dasharray="4 16"/>
+    <g fill="#d9a441">
+      <circle cx="250" cy="380" r="14"/><circle cx="320" cy="366" r="14"/><circle cx="386" cy="392" r="14"/>
+    </g>
+    <g fill="#2a9d8f">
+      <circle cx="284" cy="408" r="10"/><circle cx="354" cy="404" r="10"/>
+    </g>
+    <path d="M170 470 Q330 500 430 470 L436 486 Q330 514 168 484 Z" fill="#4e331d"/>
+  </g>
+  <g transform="translate(60 -34)">
+    <path d="M170 470 Q150 380 210 330 Q270 282 350 300 Q430 318 450 380 Q468 438 430 470 Q330 500 170 470 Z" fill="#1d4e89"/>
+    <path d="M182 458 Q170 386 220 344 Q276 300 344 316 Q414 332 432 384 Q446 430 416 456 Q324 484 182 458 Z" fill="#275d9e"/>
+    <path d="M196 448 Q240 424 300 428 Q370 432 418 452" fill="none" stroke="#f5ede1" stroke-width="7" stroke-linecap="round" stroke-dasharray="4 16"/>
+    <g fill="#f5ede1">
+      <circle cx="250" cy="380" r="13"/><circle cx="320" cy="366" r="13"/><circle cx="386" cy="392" r="13"/>
+    </g>
+    <g fill="#d9a441">
+      <circle cx="284" cy="408" r="10"/><circle cx="354" cy="404" r="10"/>
+    </g>
+    <path d="M170 470 Q330 500 430 470 L436 486 Q330 514 168 484 Z" fill="#123a6b"/>
+  </g>
+</svg>

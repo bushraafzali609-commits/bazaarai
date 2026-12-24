@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Balkh silver belt buckle">
+  <rect width="800" height="600" fill="#f5ede1"/>
+  <ellipse cx="400" cy="520" rx="300" ry="28" fill="#e5d8c4"/>
+  <g>
+    <path d="M40 250 L760 250 L760 400 L40 400 Z" fill="#5e3f26"/>
+    <path d="M40 250 L760 250 L760 286 L40 286 Z" fill="#7a5433"/>
+    <path d="M40 364 L760 364 L760 400 L40 400 Z" fill="#4e331d"/>
+    <g fill="#8a6133">
+      <circle cx="110" cy="325" r="9"/><circle cx="170" cy="325" r="9"/>
+      <circle cx="630" cy="325" r="9"/><circle cx="690" cy="325" r="9"/>
+    </g>
+    <path d="M210 250 L210 400" stroke="#4e331d" stroke-width="5" stroke-dasharray="12 9"/>
+    <path d="M590 250 L590 400" stroke="#4e331d" stroke-width="5" stroke-dasharray="12 9"/>
+  </g>
+  <g transform="translate(400 325)">
+    <ellipse rx="150" ry="128" fill="#c9ced4" stroke="#7d858e" stroke-width="8"/>
+    <ellipse rx="150" ry="128" fill="none" stroke="#f0f3f6" stroke-width="4" opacity="0.8"/>
+    <ellipse rx="122" ry="100" fill="none" stroke="#7d858e" stroke-width="4"/>
+    <g fill="none" stroke="#7d858e" stroke-width="5">
+      <path d="M0 -84 L24 -24 L84 0 L24 24 L0 84 L-24 24 L-84 0 L-24 -24 Z"/>
+    </g>
+    <path d="M0 -54 L16 -16 L54 0 L16 16 L0 54 L-16 16 L-54 0 L-16 -16 Z" fill="#b8bfc7" stroke="#7d858e" stroke-width="4"/>
+    <circle r="18" fill="#c9ced4" stroke="#7d858e" stroke-width="4"/>
+    <circle r="8" fill="#7d858e"/>
+    <g fill="#d9a441" stroke="#a87b25" stroke-width="3">
+      <circle cx="0" cy="-104" r="12"/><circle cx="0" cy="104" r="12"/>
+      <circle cx="-134" cy="0" r="12"/><circle cx="134" cy="0" r="12"/>
+      <circle cx="-95" cy="-74" r="10"/><circle cx="95" cy="-74" r="10"/>
+      <circle cx="-95" cy="74" r="10"/><circle cx="95" cy="74" r="10"/>
+    </g>
+    <g fill="none" stroke="#f0f3f6" stroke-width="5" stroke-linecap="round" opacity="0.9">
+      <path d="M-104 -66 Q-70 -104 -24 -114"/>
+    </g>
+    <path d="M-150 0 L-196 -34 L-196 34 Z" fill="#c9ced4" stroke="#7d858e" stroke-width="6"/>
+    <path d="M150 0 L196 -34 L196 34 Z" fill="#c9ced4" stroke="#7d858e" stroke-width="6"/>
+  </g>
+</svg>

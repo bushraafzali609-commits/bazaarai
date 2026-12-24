@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Blue glazed Afghan pottery vase">
+  <rect width="800" height="600" fill="#f5ede1"/>
+  <ellipse cx="400" cy="524" rx="180" ry="24" fill="#e0d3bf"/>
+  <path d="M400 118 C378 118 368 138 366 158 C330 200 298 254 298 334 C298 424 344 484 400 484 C456 484 502 424 502 334 C502 254 470 200 434 158 C432 138 422 118 400 118 Z" fill="#1d4e89"/>
+  <path d="M400 118 C378 118 368 138 366 158 C348 174 334 192 324 212 C360 232 440 232 476 212 C466 192 452 174 434 158 C432 138 422 118 400 118 Z" fill="#2a9d8f"/>
+  <ellipse cx="400" cy="118" rx="36" ry="12" fill="#123a6b"/>
+  <ellipse cx="400" cy="118" rx="24" ry="7" fill="#0d2a4e"/>
+  <path d="M340 268 C356 254 444 254 460 268" fill="none" stroke="#e8c9a0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M316 400 C356 424 444 424 484 400" fill="none" stroke="#e8c9a0" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#f5ede1">
+    <circle cx="400" cy="320" r="16"/>
+    <circle cx="366" cy="298" r="12"/>
+    <circle cx="434" cy="298" r="12"/>
+    <circle cx="366" cy="342" r="12"/>
+    <circle cx="434" cy="342" r="12"/>
+  </g>
+  <circle cx="400" cy="320" r="7" fill="#d9a441"/>
+  <g fill="#2a9d8f">
+    <circle cx="330" cy="356" r="9"/>
+    <circle cx="470" cy="356" r="9"/>
+    <circle cx="400" cy="378" r="9"/>
+    <circle cx="352" cy="378" r="7"/>
+    <circle cx="448" cy="378" r="7"/>
+  </g>
+  <g fill="#e8c9a0">
+    <circle cx="344" cy="240" r="6"/>
+    <circle cx="400" cy="234" r="6"/>
+    <circle cx="456" cy="240" r="6"/>
+  </g>
+  <path d="M330 484 L470 484 L452 512 L348 512 Z" fill="#123a6b"/>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Tajik embroidered skullcap tikai">
+  <rect width="800" height="600" fill="#f5ede1"/>
+  <ellipse cx="400" cy="520" rx="230" ry="30" fill="#e5d8c4"/>
+  <g>
+    <ellipse cx="400" cy="470" rx="215" ry="60" fill="#123a6b"/>
+    <ellipse cx="400" cy="452" rx="215" ry="60" fill="#1d4e89"/>
+    <ellipse cx="400" cy="452" rx="215" ry="60" fill="none" stroke="#d9a441" stroke-width="6" stroke-dasharray="14 10"/>
+    <ellipse cx="400" cy="300" rx="215" ry="165" fill="#275d9e"/>
+    <ellipse cx="400" cy="300" rx="215" ry="165" fill="none" stroke="#123a6b" stroke-width="6"/>
+    <ellipse cx="400" cy="300" rx="168" ry="128" fill="none" stroke="#d9a441" stroke-width="7" stroke-dasharray="18 12"/>
+    <ellipse cx="400" cy="300" rx="120" ry="90" fill="none" stroke="#a63a2b" stroke-width="6" stroke-dasharray="10 9"/>
+  </g>
+  <g>
+    <g transform="translate(400 300)">
+      <g fill="#a63a2b">
+        <path d="M0 -54 L18 -18 L54 0 L18 18 L0 54 L-18 18 L-54 0 L-18 -18 Z"/>
+      </g>
+      <g fill="#d9a441">
+        <path d="M0 -32 L11 -11 L32 0 L11 11 L0 32 L-11 11 L-32 0 L-11 -11 Z"/>
+      </g>
+      <circle r="12" fill="#f5ede1"/>
+      <circle r="6" fill="#a63a2b"/>
+    </g>
+    <g fill="#e8c9a0">
+      <path d="M400 172 q16 20 0 40 q-16 -20 0 -40 Z"/>
+      <path d="M400 388 q16 20 0 40 q-16 -20 0 -40 Z"/>
+      <path d="M268 300 q20 16 40 0 q-20 -16 -40 0 Z"/>
+      <path d="M492 300 q20 16 40 0 q-20 -16 -40 0 Z"/>
+    </g>
+    <g fill="#2a9d8f">
+      <circle cx="310" cy="215" r="12"/><circle cx="490" cy="215" r="12"/>
+      <circle cx="310" cy="385" r="12"/><circle cx="490" cy="385" r="12"/>
+    </g>
+    <g fill="#d9a441">
+      <circle cx="344" cy="182" r="8"/><circle cx="456" cy="182" r="8"/>
+      <circle cx="344" cy="418" r="8"/><circle cx="456" cy="418" r="8"/>
+      <circle cx="240" cy="252" r="8"/><circle cx="560" cy="252" r="8"/>
+      <circle cx="240" cy="348" r="8"/><circle cx="560" cy="348" r="8"/>
+    </g>
+    <g fill="#a63a2b">
+      <circle cx="400" cy="212" r="9"/><circle cx="400" cy="388" r="9"/>
+      <circle cx="312" cy="300" r="9"/><circle cx="488" cy="300" r="9"/>
+    </g>
+    <g fill="none" stroke="#e8c9a0" stroke-width="4" stroke-linecap="round">
+      <path d="M280 240 q60 -46 110 -40 M520 240 q-60 -46 -110 -40"/>
+      <path d="M280 360 q60 46 110 40 M520 360 q-60 46 -110 40"/>
+    </g>
+  </g>
+</svg>

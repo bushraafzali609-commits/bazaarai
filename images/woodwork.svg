@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Carved Afghan walnut wood panel">
+  <defs>
+    <pattern id="star" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="#7a5433"/>
+      <g stroke="#4e331d" stroke-width="4" fill="none">
+        <path d="M60 12 L108 60 L60 108 L12 60 Z"/>
+        <path d="M60 30 L90 60 L60 90 L30 60 Z"/>
+        <path d="M12 12 L36 36 M108 12 L84 36 M12 108 L36 84 M108 108 L84 84"/>
+      </g>
+      <g fill="#a87c4e">
+        <circle cx="60" cy="60" r="9"/>
+        <circle cx="0" cy="0" r="7"/><circle cx="120" cy="0" r="7"/>
+        <circle cx="0" cy="120" r="7"/><circle cx="120" cy="120" r="7"/>
+      </g>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="#5e3f26"/>
+  <rect x="26" y="26" width="748" height="548" rx="8" fill="#8a6136"/>
+  <rect x="46" y="46" width="708" height="508" fill="url(#star)"/>
+  <rect x="46" y="46" width="708" height="508" fill="none" stroke="#4e331d" stroke-width="8"/>
+  <rect x="64" y="64" width="672" height="472" fill="none" stroke="#c99b62" stroke-width="3" stroke-dasharray="18 12"/>
+  <g stroke="#4e331d" stroke-width="3" fill="none" opacity="0.6">
+    <path d="M0 0 L800 600 M800 0 L0 600" opacity="0"/>
+  </g>
+  <g fill="#4e331d" opacity="0.35">
+    <rect x="0" y="140" width="800" height="4"/>
+    <rect x="0" y="300" width="800" height="4"/>
+    <rect x="0" y="460" width="800" height="4"/>
+  </g>
+</svg>
